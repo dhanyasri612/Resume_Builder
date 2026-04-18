@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "674824875737",
+    "project_id": "oauthentication-system-sample",
+    "storage_bucket": "oauthentication-system-sample.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674824875737:android:11f6d1246eb4bc1b4098c8",
+        "android_client_info": {
+          "package_name": "com.example.resume_builder"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "674824875737-2jp6klc5achulnv4eq32cgn7r541h9dg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfYE5_2T6FbBYF-XP3lFV1vlhGVeWLcJo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "674824875737-2jp6klc5achulnv4eq32cgn7r541h9dg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
